@@ -2,14 +2,12 @@
 
 import Link from "next/link";
 import { Mail } from "lucide-react";
-import { Button } from "@/components/ui/button";
-import { Input } from "@/components/ui/input";
 
 export function Footer() {
     return (
         <footer className="bg-muted text-muted-foreground border-t">
             <div className="container mx-auto px-4 sm:px-6 lg:px-8 py-12">
-                <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
                     <div className="md:col-span-1">
                         <Link href="/" className="text-2xl font-bold text-primary mb-4 block">
                             ProteinForIndia
@@ -40,24 +38,14 @@ export function Footer() {
                         </ul>
                     </div>
 
-                    <div>
-                        <h3 className="text-lg font-semibold text-foreground mb-4">Join the Movement</h3>
-                        <p className="text-sm mb-4">Subscribe to our newsletter for weekly high-protein Indian recipes and tips.</p>
-                        <form className="flex gap-2" onSubmit={(e) => e.preventDefault()}>
-                            <Input type="email" placeholder="Email address" className="bg-background" />
-                            <Button type="submit" className="text-primary-foreground">Subscribe</Button>
-                        </form>
-                    </div>
+
                 </div>
 
                 <div className="mt-12 pt-8 border-t border-border/40 flex flex-col md:flex-row justify-between items-center">
                     <p className="text-sm">
                         &copy; {new Date().getFullYear()} ProteinForIndia. A public health initiative.
                     </p>
-                    <div className="flex space-x-6 mt-4 md:mt-0 text-sm">
-                        <Link href="#" className="hover:text-primary transition-colors">Privacy Policy</Link>
-                        <Link href="#" className="hover:text-primary transition-colors">Terms of Service</Link>
-                    </div>
+
                 </div>
             </div>
         </footer>
